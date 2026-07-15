@@ -1,0 +1,6 @@
+{
+  "name": "ImpactAI",
+  "description": "A modern SaaS web application for project impact analysis and AI reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
